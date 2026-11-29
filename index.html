@@ -6,10 +6,10 @@
 <title>Scattered Layout</title>
 <style>
   * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
-  html, body { margin:0; padding:0; height:100%; background:#1e1f2b; overflow:hidden; }
+  html, body { margin:0; padding:0; height:100%; width:100%; background:#1e1f2b; overflow:hidden; }
   body { font-family: system-ui,'Segoe UI',Roboto,sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; min-height:100dvh; }
-  .stage { position: relative; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 30% 40%, #2f3145 0%, #1b1d2a 100%); touch-action: none; }
-  .image-canvas { position: relative; width: 688px; height: 579px; background: #ffffff; background-image: none; border-radius: 0px; border: none; box-shadow: inset 0 0 0 1px #4a4d62, 0 25px 40px -10px black; overflow: hidden; transform-origin: center center; touch-action: none; flex: 0 0 auto; }
+  .stage { position: relative; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; display: flex; align-items: center; justify-content: center; touch-action: none; }
+  .image-canvas { position: relative; width: 100vw; height: 100vh; height: 100dvh; background: #ffffff; background-image: none; border-radius: 0px; border: none; box-shadow: none; overflow: hidden; transform-origin: center center; touch-action: none; flex: 0 0 auto; }
   .draggable-item { position:absolute; cursor:grab; transition:filter .15s; filter:drop-shadow(0 6px 10px rgba(0,0,0,.5)); transform-origin:center center; touch-action:none; }
   .draggable-item.selected { outline:2px solid #b9b9ff; outline-offset:3px; filter:drop-shadow(0 0 12px #b1b1ff) drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
   .video-wrapper { position:relative; background:#0a0a10; border-radius:10px; overflow:hidden; border:2px solid #3a3a55; }
@@ -25,7 +25,6 @@
   .lightbox-hint { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); color: #cfd4e8; font-size: 0.8rem; opacity: 0.7; background: rgba(20,22,34,0.7); padding: 6px 14px; border-radius: 40px; pointer-events: none; white-space: nowrap; }
 
   @media (max-width:640px) {
-    .image-canvas { border-radius:12px; }
     .lightbox { padding: 12px; }
     .lightbox img { max-width: calc(100vw - 24px); max-height: calc(100vh - 24px); }
   }
@@ -35,32 +34,32 @@
 <div class="stage" id="stage">
   <div class="image-canvas" id="imageCanvas">
 
-<div class="draggable-item" data-type="image" style="left:134.91px; top:122.431px; transform:rotate(3.60985deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:274.388px; top:323.669px; transform:rotate(-4.17946deg); cursor:grab;">
   <img src="images/cassette.jpg" alt="cassette.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:530.868px; top:237.796px; transform:rotate(3.76201deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:162.302px; top:231.832px; transform:rotate(-0.0779575deg); cursor:grab;">
   <img src="images/newpaperArticle.jpg" alt="newpaperArticle.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:418.536px; top:28.242px; transform:rotate(14.8651deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:421.488px; top:316.888px; transform:rotate(-8.1215deg); cursor:grab;">
   <img src="images/onStage.jpg" alt="onStage.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:474.625px; top:137.038px; transform:rotate(6.21197deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:92.8626px; top:109.22px; transform:rotate(2.80066deg); cursor:grab;">
   <img src="images/onStageCloseUp.jpg" alt="onStageCloseUp.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:55.0782px; top:307.222px; transform:rotate(-12.9326deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:505px; top:70.9213px; transform:rotate(0.796447deg); cursor:grab;">
   <img src="images/poster24Feb.jpg" alt="poster24Feb.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:226.077px; top:46.3863px; transform:rotate(13.6103deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:396.745px; top:370.014px; transform:rotate(6.25077deg); cursor:grab;">
   <img src="images/posterStained23Sept.jpg" alt="posterStained23Sept.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:24.451px; top:76.505px; transform:rotate(3.10943deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:67.7585px; top:239.366px; transform:rotate(5.83836deg); cursor:grab;">
   <img src="images/songList.jpg" alt="songList.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="image" style="left:499.848px; top:348.311px; transform:rotate(-2.56878deg); cursor:grab;">
+<div class="draggable-item" data-type="image" style="left:288.501px; top:310.697px; transform:rotate(14.3354deg); cursor:grab;">
   <img src="images/steveLyonsArticle.jpg" alt="steveLyonsArticle.jpg" style="display:block; max-width:200px; max-height:200px; width:auto; height:auto; border-radius:6px; pointer-events:none;" draggable="false">
 </div>
-<div class="draggable-item" data-type="video" style="left:192.861px; top:235.105px; transform:rotate(-8.23814deg); cursor:grab;">
-  <div class="video-wrapper" style="position:relative; width:330px; height:253px; background:#0a0a10; border-radius:10px; overflow:hidden; border:2px solid #3a3a55;">
+<div class="draggable-item" data-type="video" style="left:204.388px; top:88.989px; transform:rotate(11.7598deg); cursor:grab;">
+  <div class="video-wrapper" style="position:relative; width:338px; height:243px; background:#0a0a10; border-radius:10px; overflow:hidden; border:2px solid #3a3a55;">
     <div class="video-drag-handle" style="position:absolute; top:0; left:0; right:0; height:20px; background:rgba(20,22,34,0.85); color:#cfd4e8; font-size:10px; font-weight:600; display:flex; align-items:center; justify-content:center; gap:6px; cursor:grab; z-index:50; border-bottom:1px solid #4a4d62;">⠿ drag</div>
     <iframe src="https://www.youtube.com/embed/videoseries?controls=1&modestbranding=1&rel=0&iv_load_policy=3&list=PLJsQGxTZzYPAUKf1yQwLU0vharkoSkKAK" style="display:block; width:100%; height:calc(100% - 20px); border:none; position:absolute; top:20px; left:0; z-index:1;" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
@@ -78,21 +77,18 @@
   const canvas = document.getElementById('imageCanvas');
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
-  const DESIGN_W = 688;
-  const DESIGN_H = 579;
+  // Design dimensions were captured at export time; the canvas now stretches
+  // to the live viewport, so we adapt gestures to the current on-screen size.
+  const DESIGN_W = 747;
+  const DESIGN_H = 602;
 
-  // Fit-to-viewport scaling
-  function fit() {
-    const vw = stage.clientWidth;
-    const vh = stage.clientHeight;
-    const pad = 8;
-    const scale = Math.min((vw - pad) / DESIGN_W, (vh - pad) / DESIGN_H, 1);
-    canvas.style.transform = 'scale(' + scale + ')';
-    canvas.dataset.scale = scale;
+  function currentScale() {
+    // Canvas is 100vw x 100vh; items are positioned in design coordinates.
+    // Compute the scale factor so gestures feel natural at any viewport size.
+    const vw = canvas.clientWidth || 1;
+    const vh = canvas.clientHeight || 1;
+    return { sx: vw / DESIGN_W, sy: vh / DESIGN_H };
   }
-  fit();
-  window.addEventListener('resize', fit);
-  window.addEventListener('orientationchange', () => setTimeout(fit, 100));
 
   // Lightbox
   function openLightbox(src, alt) {
@@ -116,11 +112,9 @@
   let activeGesture = null, dragTarget = null, dragIframe = null, dragOffsetX = 0, dragOffsetY = 0;
   let resizeTarget = null, resizeStartX = 0, resizeStartY = 0, resizeStartW = 0, resizeStartH = 0;
 
-  function currentScale() { return parseFloat(canvas.dataset.scale) || 1; }
   function canvasPoint(e) {
     const r = canvas.getBoundingClientRect();
-    const s = currentScale();
-    return { x: (e.clientX - r.left) / s, y: (e.clientY - r.top) / s };
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
   }
 
   function bringToFront(el){ if(!el||!el.parentNode)return; if(canvas.lastElementChild===el)return; canvas.appendChild(el); }
@@ -151,27 +145,30 @@
 
   function onMove(e){
     if(!activeGesture) return;
-    const s = currentScale();
     if(activeGesture === 'drag'){
       const p = canvasPoint(e);
       let nl = p.x - dragOffsetX;
       let nt = p.y - dragOffsetY;
       const w = dragTarget.offsetWidth;
       const h = dragTarget.offsetHeight;
-      nl = Math.min(Math.max(0, nl), Math.max(0, DESIGN_W - w));
-      nt = Math.min(Math.max(0, nt), Math.max(0, DESIGN_H - h));
+      const cw = canvas.clientWidth;
+      const ch = canvas.clientHeight;
+      nl = Math.min(Math.max(0, nl), Math.max(0, cw - w));
+      nt = Math.min(Math.max(0, nt), Math.max(0, ch - h));
       dragTarget.style.left = nl + 'px';
       dragTarget.style.top = nt + 'px';
     } else if(activeGesture === 'resize'){
       const minW = 180, minH = 120;
-      const dx = (e.clientX - resizeStartX) / s;
-      const dy = (e.clientY - resizeStartY) / s;
+      const dx = e.clientX - resizeStartX;
+      const dy = e.clientY - resizeStartY;
       const wl = parseFloat(resizeTarget.wrapper.style.left)||0;
       const wt = parseFloat(resizeTarget.wrapper.style.top)||0;
+      const cw = canvas.clientWidth;
+      const ch = canvas.clientHeight;
       let nw = resizeStartW + dx;
       let nh = resizeStartH + dy;
-      nw = Math.max(minW, Math.min(nw, DESIGN_W - wl - 4));
-      nh = Math.max(minH, Math.min(nh, DESIGN_H - wt - 4));
+      nw = Math.max(minW, Math.min(nw, cw - wl - 4));
+      nh = Math.max(minH, Math.min(nh, ch - wt - 4));
       resizeTarget.videoWrapper.style.width = nw + 'px';
       resizeTarget.videoWrapper.style.height = nh + 'px';
     }
