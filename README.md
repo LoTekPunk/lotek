@@ -1,3 +1,3 @@
 LoTek website ephemera & music videos
-This is the saved output file from the Scatter Admin configurator webpage.
+This is the export file from "Random Layout Generator for Websites Rev12"
 October 2026, November 2026, 
